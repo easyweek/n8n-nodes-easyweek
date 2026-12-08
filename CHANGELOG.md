@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- First release on npm: public access and provenance set in the package.
+
 ## 1.0.0
 
 - EasyWeek Trigger: starts a workflow on every new booking, optionally only for chosen locations.

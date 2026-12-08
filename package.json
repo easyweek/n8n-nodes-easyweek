@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-easyweek",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "n8n nodes for EasyWeek online appointment booking: start workflows on new bookings, create and manage bookings and clients, read services, staff and free time slots.",
 	"license": "MIT",
 	"homepage": "https://github.com/easyweek/n8n-nodes-easyweek",
@@ -21,7 +21,7 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/easyweek/n8n-nodes-easyweek.git"
+		"url": "git+https://github.com/easyweek/n8n-nodes-easyweek.git"
 	},
 	"bugs": {
 		"url": "https://github.com/easyweek/n8n-nodes-easyweek/issues"
@@ -38,6 +38,10 @@
 	"files": [
 		"dist"
 	],
+	"publishConfig": {
+		"access": "public",
+		"provenance": true
+	},
 	"n8n": {
 		"n8nNodesApiVersion": 1,
 		"strict": true,
