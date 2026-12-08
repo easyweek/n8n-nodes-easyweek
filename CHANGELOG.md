@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3
+
+- Node and credential icons show the EasyWeek business logo (black).
+
 ## 1.0.2
 
 - Released from GitHub Actions through npm trusted publishing, with provenance.
