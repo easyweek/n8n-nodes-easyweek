@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Released from GitHub Actions through npm trusted publishing, with provenance.
+
 ## 1.0.1
 
 - First release on npm: public access and provenance set in the package.
